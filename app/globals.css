@@ -218,7 +218,7 @@ body {
   color: rgba(255, 255, 255, 0.7);
 }
 
-:root {
+@theme inline {
   --font-heading: var(--font-sans);
   --font-sans: var(--font-sans);
   --color-sidebar-ring: var(--sidebar-ring);
