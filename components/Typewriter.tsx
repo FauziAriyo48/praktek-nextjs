@@ -55,7 +55,7 @@ export default function Typewriter({
         <span className="invisible" aria-hidden="true">
         {text}
         </span>
-        <span className="absolute inset-0 whitespace-pre-wrap">
+        <span className="absolute inset-0 whitespace-pre-wrap text-gradient">
         {text.slice(0, count)}
         </span>
     </span>
