@@ -122,3 +122,63 @@ body {
   background-clip: text;
   color: transparent;
 }
+
+/* ===== Tipografi ala PPDB Al Kautsar ===== */
+.font-display {
+  font-family: var(--font-serif-display), Georgia, "Times New Roman", serif;
+}
+
+.eyebrow {
+  font-size: 0.75rem; /* 12px */
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(125, 211, 252, 0.9); /* sky-300 */
+  font-weight: 500;
+}
+
+@media (max-width: 640px) {
+  .eyebrow {
+    font-size: 0.625rem; /* 10px */
+    letter-spacing: 0.18em;
+  }
+}
+
+.section-title {
+  font-family: var(--font-serif-display), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.5rem, 6vw, 4rem); /* 40px → 64px */
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+
+.sub-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.8125rem; /* 13px */
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.sub-label::before {
+  content: "";
+  width: 2rem;
+  height: 1px;
+  background: #f59e0b; /* aksen oranye seperti di gambar */
+}
+
+@media (max-width: 640px) {
+  .sub-label {
+    font-size: 0.6875rem; /* 11px */
+  }
+  .sub-label::before {
+    width: 1.25rem;
+  }
+}
+
+.body-text {
+  font-size: clamp(0.9375rem, 1.5vw, 1.0625rem); /* 15px → 17px */
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.7);
+}

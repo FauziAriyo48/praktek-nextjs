@@ -1,16 +1,15 @@
 import { projects } from "@/lib/data";
 import Reveal from "./Reveal";
 import { ExternalLink } from "lucide-react";
+import Typewriter from "./Typewriter";
 
 export default function Projects() {
   return (
     <section id="projects" className="max-w-5xl mx-auto px-6 py-24">
       <Reveal>
-        <p className="text-sky-400 text-sm tracking-widest uppercase mb-2">
-          My Work
-        </p>
-        <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-gradient mb-10">
-          Featured Projects
+        <p className="eyebrow mb-3">My Work</p>
+        <h2 className="section-title text-gradient mb-10">
+        <Typewriter text="Featured Projects" speed={40} />
         </h2>
       </Reveal>
 

@@ -4,6 +4,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { ArrowDown } from "lucide-react";
 import { profile } from "@/lib/data";
+import Typewriter from "./Typewriter";
 
 export default function Hero() {
   const ref = useRef<HTMLElement>(null);
@@ -34,7 +35,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.15, duration: 0.7 }}
-          className="text-white/60 text-sm md:text-base tracking-widest uppercase"
+          className="eyebrow"
         >
           Hello, I&apos;m
         </motion.p>
@@ -43,24 +44,33 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.25, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-gradient max-w-4xl"
+          className="section-title text-gradient max-w-4xl"
         >
-          {profile.name}
+          <Typewriter text={profile.name} speed={40} delay={500} />
         </motion.h1>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.4, duration: 0.7 }}
+          className="sub-label justify-center"
+        >
+          {profile.tagline}
+        </motion.div>
 
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.4, duration: 0.7 }}
-          className="text-white/70 max-w-2xl text-sm md:text-lg leading-relaxed"
+          transition={{ delay: 0.55, duration: 0.7 }}
+          className="body-text max-w-2xl"
         >
-          {profile.tagline} · {profile.institution}
+          {profile.institution}
         </motion.p>
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.55, duration: 0.7 }}
+          transition={{ delay: 0.7, duration: 0.7 }}
           className="flex flex-wrap items-center justify-center gap-4 mt-4"
         >
           <a

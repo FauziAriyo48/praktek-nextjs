@@ -1,15 +1,14 @@
 import { profile } from "@/lib/data";
 import Reveal from "./Reveal";
+import Typewriter from "./Typewriter";
 
 export default function About() {
   return (
     <section id="about" className="max-w-5xl mx-auto px-6 py-24">
       <Reveal>
-        <p className="text-sky-400 text-sm tracking-widest uppercase mb-2">
-          About Me
-        </p>
-        <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-gradient mb-10">
-          Education &amp; Background
+        <p className="eyebrow mb-3">About Me</p>
+        <h2 className="section-title text-gradient mb-10">
+        <Typewriter text="Education & Background" speed={35} />
         </h2>
       </Reveal>
 

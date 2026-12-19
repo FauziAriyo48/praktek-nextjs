@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { X } from "lucide-react";
 import { certificates } from "@/lib/data";
 import Reveal from "./Reveal";
+import Typewriter from "./Typewriter";
 
 export default function Certificates() {
   const [active, setActive] = useState<(typeof certificates)[number] | null>(null);
@@ -12,11 +13,9 @@ export default function Certificates() {
   return (
     <section id="certificates" className="max-w-5xl mx-auto px-6 py-24">
       <Reveal>
-        <p className="text-sky-400 text-sm tracking-widest uppercase mb-2">
-          Achievements
-        </p>
-        <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-gradient mb-10">
-          Certificates
+        <p className="eyebrow mb-3">Achievements</p>
+        <h2 className="section-title text-gradient mb-10">
+        <Typewriter text="Certificates" speed={45} />
         </h2>
       </Reveal>
 
