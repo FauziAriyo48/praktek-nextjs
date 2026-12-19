@@ -36,7 +36,7 @@ export default function About() {
             <div>
               <h3 className="text-xl font-semibold mb-4">Graduate Profile</h3>
               <p className="text-white/70 text-sm md:text-base leading-relaxed">
-                Graduate in Computer Engineering Technology — focused on embedded
+                Graduate in Computer Engineering Technology focused on embedded
                 systems, networking, and software development for IoT and digital
                 systems.
               </p>
