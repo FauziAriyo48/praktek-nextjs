@@ -50,23 +50,14 @@ export default function Typewriter({
     return () => cancelAnimationFrame(rafId);
   }, [inView, text, speed, delay]);
 
-  return (
-    <span ref={ref} className={`grid ${className}`}>
-      {/* Placeholder tak terlihat untuk mengunci ukuran */}
-      <span className="invisible col-start-1 row-start-1" aria-hidden="true">
+    return (
+    <span ref={ref} className={`relative inline-block ${className}`}>
+        <span className="invisible" aria-hidden="true">
         {text}
-      </span>
-
-      {/* Teks yang sudah muncul dengan fade-in + blur lembut */}
-      <motion.span
-        className="col-start-1 row-start-1 wrap-break-word"
-        initial={{ opacity: 0.85, filter: "blur(2px)" }}
-        animate={{ opacity: 1, filter: "blur(0px)" }}
-        transition={{ duration: 0.2, ease: "easeOut" }}
-        key={count}
-      >
+        </span>
+        <span className="absolute inset-0 whitespace-pre-wrap">
         {text.slice(0, count)}
-      </motion.span>
+        </span>
     </span>
-  );
+    );
 }
