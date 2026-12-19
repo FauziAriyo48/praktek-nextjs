@@ -182,8 +182,10 @@ body {
   font-family: var(--font-serif-display), Georgia, serif;
   font-weight: 400;
   font-size: clamp(2.5rem, 6vw, 4rem); /* 40px → 64px */
-  line-height: 1.05;
+  line-height: 1.35;
   letter-spacing: -0.01em;
+  padding-bottom: 0.18em;
+  overflow: visible;
 }
 
 .sub-label {
@@ -297,12 +299,16 @@ body {
 
 @layer base {
   * {
-    @apply border-border outline-ring/50;
+    border-color: var(--border);
+    outline-color: color-mix(in oklab, var(--ring) 50%, transparent);
   }
   body {
-    @apply bg-background text-foreground;
+    background-color: #05060a;
+    color: #f5f5f7;
   }
   html {
-    @apply font-sans;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter",
+      "Segoe UI", sans-serif;
   }
 }
+
